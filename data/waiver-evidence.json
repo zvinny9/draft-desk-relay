@@ -2,28 +2,28 @@
   "version": 2,
   "season": 2026,
   "week": 17,
-  "generatedAt": "2026-12-31T16:19:16.797Z",
+  "generatedAt": "2027-01-01T01:21:24.903Z",
   "rows": [],
   "failures": [
     {
       "source": "fp",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+      "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
       "error": "No verified current article",
       "attempts": [
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
+          "error": "HTTP 404"
+        },
         {
           "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
           "error": "HTTP 404"
         },
         {
           "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
           "error": "HTTP 404"
         }
       ],
@@ -65,19 +65,19 @@
       "rows": 0,
       "attempts": [
         {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
+          "error": "HTTP 404"
+        },
+        {
           "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
           "error": "HTTP 404"
         },
         {
           "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
           "error": "HTTP 404"
         }
       ]
