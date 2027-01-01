@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "season": 2026,
+  "week": 17,
+  "generatedAt": "2027-01-01T01:21:24.903Z",
+  "rows": [],
+  "failures": [
+    {
+      "source": "fp",
+      "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+      "error": "No verified current article",
+      "attempts": [
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
+          "error": "HTTP 404"
+        }
+      ],
+      "retainedRows": 0
+    },
+    {
+      "source": "ft",
+      "url": "https://www.fftoday.com/articles/woods/26-touch-transfer-wk17.html",
+      "error": "No verified current article",
+      "attempts": [
+        {
+          "url": "https://www.fftoday.com/articles/woods/26-touch-transfer-wk17.html",
+          "error": "HTTP 403"
+        }
+      ],
+      "retainedRows": 0
+    },
+    {
+      "source": "dn",
+      "url": "https://www.dynastynerds.com/waiver-wire/week-17-waiver-wire-faab-guide-2026/",
+      "error": "No verified current article",
+      "attempts": [
+        {
+          "url": "https://www.dynastynerds.com/waiver-wire/week-17-waiver-wire-faab-guide-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.dynastynerds.com/waiver-wire/week-17-waiver-wire-2026/",
+          "error": "HTTP 404"
+        }
+      ],
+      "retainedRows": 0
+    }
+  ],
+  "sourceStatus": [
+    {
+      "source": "fp",
+      "status": "failed",
+      "rows": 0,
+      "attempts": [
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/01/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-17/",
+          "error": "HTTP 404"
+        }
+      ]
+    },
+    {
+      "source": "ft",
+      "status": "failed",
+      "rows": 0,
+      "attempts": [
+        {
+          "url": "https://www.fftoday.com/articles/woods/26-touch-transfer-wk17.html",
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "source": "dn",
+      "status": "failed",
+      "rows": 0,
+      "attempts": [
+        {
+          "url": "https://www.dynastynerds.com/waiver-wire/week-17-waiver-wire-faab-guide-2026/",
+          "error": "HTTP 404"
+        },
+        {
+          "url": "https://www.dynastynerds.com/waiver-wire/week-17-waiver-wire-2026/",
+          "error": "HTTP 404"
+        }
+      ]
+    }
+  ]
+}
